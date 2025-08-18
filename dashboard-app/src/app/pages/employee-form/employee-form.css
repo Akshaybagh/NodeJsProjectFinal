@@ -1,0 +1,93 @@
+/* Container */
+.employee-form {
+  width: 400px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Input fields */
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+input {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccd1d9;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #3498db;
+}
+
+/* Error messages */
+.error {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Form actions */
+.form-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px; /* space between buttons */
+}
+
+/* Common button styles */
+.form-btn {
+  flex: 1;
+  padding: 12px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+/* Submit button color */
+.submit-btn {
+  background-color: #2ecc71;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #27ae60;
+}
+
+/* Back button color */
+.back-btn {
+  background-color: #3498db;
+}
+
+.back-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Disabled state */
+.form-btn:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}

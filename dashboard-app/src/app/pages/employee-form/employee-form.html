@@ -1,0 +1,31 @@
+<app-navbar></app-navbar>
+<h2>{{ editMode ? 'Edit Employee' : 'Add Employee' }}</h2>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()" class="employee-form">
+  <div class="form-group">
+    <label for="fname">First Name</label>
+    <input id="fname" type="text" formControlName="fname" />
+    <small class="error" *ngIf="form.get('fname')?.invalid && form.get('fname')?.touched">
+      First name is required
+    </small>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input id="email" type="email" formControlName="email" />
+    <small class="error" *ngIf="form.get('email')?.invalid && form.get('email')?.touched">
+      Please enter a valid email
+    </small>
+  </div>
+ 
+  <div class="form-actions">
+  <button type="submit" [disabled]="form.invalid" class="form-btn submit-btn">
+    {{ editMode ? 'Update' : 'Add' }}
+  </button>
+
+  <button type="button" class="form-btn back-btn" (click)="router.navigate(['/employee'])">
+   Discard
+  </button>
+</div>
+
+</form>
